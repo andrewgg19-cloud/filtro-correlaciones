@@ -1,4 +1,7 @@
 # El filtro también puede crear correlaciones 📊
+
+**Autor:** Andrés Germán García  
+**Cita bibliográfica:** Germán García, A.
 *(English version below)*
 
 Este repositorio contiene el código fuente en **LaTeX** y el modelo computacional en **Python** para el paper: *“El filtro también puede crear correlaciones: Un modelo computacional reproducible y sus implicaciones”*.
